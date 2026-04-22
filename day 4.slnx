@@ -1,4 +1,5 @@
 <Solution>
+  <Project Path="banking/banking.csproj" />
   <Project Path="day 4/day 4.csproj" />
   <Project Path="social media/social media.csproj" />
 </Solution>
